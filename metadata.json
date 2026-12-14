@@ -1,0 +1,6 @@
+{
+  "name": "EDU HANDS – Belajar Seru dengan Gerakan Tangan",
+  "description": "Platform game edukasi interaktif Bahasa dan Matematika untuk anak TK dan SD kelas 1–6 berbasis interaksi tangan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
